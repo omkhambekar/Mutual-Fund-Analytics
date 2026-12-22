@@ -1,0 +1,44 @@
+# Day 1 – Data Ingestion Report
+
+## 1. Dataset Loading
+
+- Total CSV files expected: 10
+- Total CSV files loaded: 10
+- Dataset shape and data types checked: Yes
+
+## 2. Data Quality Checks
+
+- Missing values checked: Yes
+- Duplicate records checked: Yes
+- Empty datasets checked: Yes
+- Data anomalies identified: 0
+
+## 3. API Integration
+
+- API used: MFAPI
+- HDFC Top 100 Direct NAV fetched: Yes
+- Five additional mutual fund schemes checked:
+- &#x20;Aditya Birla Sun Life Small Cap Fund - Direct Plan - GROWTH,119556,118.57950,18-12-2026
+
+  Axis ELSS- Tax Saver Fund - Direct Plan - Growth Option,120503,120.06490,18-12-2026
+
+  Nippon India Large Cap Fund - Direct Plan - Growth Option,118632,108.04580,18-12-2026
+
+  HDFC Money Market Fund - Direct Plan - Growth Option,119092,6402.41970,18-12-2026
+
+  Quant ELSS Tax Saver Fund - Direct Plan - Growth Option,120847,471.09050,18-12-2026
+
+
+- NAV data saved as CSV \:Yes
+
+## 4. AMFI Scheme Code Validation
+
+- Total unique scheme codes: 40
+- Matching scheme codes: 40
+- Missing scheme codes: 0
+
+## 5. Conclusion
+
+Data ingestion was performed using Python, Pandas and the MFAPI REST API. Dataset quality checks and AMFI scheme code validation were conducted. NAV data was saved in CSV format for further analysis.
+
+│

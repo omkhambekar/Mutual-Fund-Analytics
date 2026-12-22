@@ -1,0 +1,39 @@
+# Mutual Fund Analytics
+
+## Project Overview
+This project focuses on analysing mutual fund data using Python, Pandas and REST API integration.
+
+## Day 1 – Data Ingestion
+
+### Activities Completed
+- Created the project folder structure.
+- Installed required Python libraries.
+- Loaded and explored 10 CSV datasets.
+- Checked dataset shapes, data types and missing values.
+- Integrated MFAPI to fetch mutual fund NAV data.
+- Saved NAV information in CSV format.
+- Explored mutual fund master data.
+- Validated AMFI scheme codes against NAV history.
+
+## Technologies Used
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+- Plotly
+- Requests
+- SQLAlchemy
+- SciPy
+- Jupyter Notebook
+
+## Project Files
+- `data_ingestion.py` – Loads and explores CSV datasets.
+- `live_nav_fetch.py` – Fetches mutual fund NAV using MFAPI.
+- `fund_exploration.py` – Explores mutual fund master data.
+- `validate_codes.py` – Validates scheme codes.
+- `requirements.txt` – Contains project dependencies.
+- `reports/` – Contains data quality summary.
+
+## Project Status
+Day 1 – Data Ingestion: Completed.
